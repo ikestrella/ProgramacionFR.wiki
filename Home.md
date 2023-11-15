@@ -11,7 +11,7 @@ En donde:
 ![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/94b1a64a-d824-4652-89eb-869ce2e54db2)
 
 ## 1. Crear una función con nombre (integracion) que use el método de Simpson para calcular el valor aproximado de cualquier función . Se recomienda analizar lo siguiente:
-Para implementar el método de Simpson en código, el cual nos da una aproximación de la integración de una función. Se definio una funcion en la cual se implementó el metodo.
+Para poder implementar el método de Simpson en código, se definio una funcion en la cual se implementó el metodo, el cual nos da una aproximación de la integración de una función:
 
 ![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/e894d5d5-e01f-4b54-92c4-6aa7670462a3)
 
@@ -20,7 +20,7 @@ Para implementar el método de Simpson en código, el cual nos da una aproximaci
 El tipo de dato que devuelve esta funcion definida es una valor de tipo Double, como lo indica la funcion.
 
 ### 1.2 ¿Cuáles son los parámetros que recibe la función?
-Esta funcion definida recibe cuatro parametros, como primer parametro la funcion que se va a integrar la cual es una funcion lambda, como segundo y tercer parametro recibe los limites en el cual a es el limite inferior y b es el limite superior. 
+Esta funcion definida recibe tres parametros, como primer parametro vemos la funcion que se va a integrar, la cual es una funcion lambda; como segundo y tercer parametro se recibe los limites en el cual a es el limite inferior y b es el limite superior. 
 
 ## 2. Aproxima el valor de las siguientes integrales definidas usando la función integracion creada en el paso 1.
 
