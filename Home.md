@@ -84,6 +84,8 @@ Se creo una funcion lambda con la cual se busca calcular el error de las aproxim
 
 ![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/928ab792-bb13-4a97-a933-7fbec6f9f8a9)
 
+Error de cada Integral:
+
 ### Integral 1:
 ![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/2f67de1d-043a-43e3-aebe-98fe5d6f6f03)
 ### Integral 2:
