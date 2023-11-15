@@ -61,6 +61,21 @@ Resultado:
 
 ![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/3a346986-dd15-43a5-833f-3cc6e1606555)
 
+### 2.6 Integral 6: 
+![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/efecdfa1-1ee5-4f27-a1f7-f75d3913de07)
+
+Resultado:
+
+![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/3457d5a8-8e08-48d9-8d7a-6468fc4a738f)
+
+### 2.7 Integral 7:
+![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/de31b65b-bcdd-4e40-9ca8-e889bd85f13f)
+
+Resultado:
+
+![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/eaf8079d-30fd-4f2a-8144-fdc12c41c9b6)
+
+ 
 ## 3. Calcula el error que se presenta en cada aproximación. El error es igual al valor absoluto de la resta entre el valor esperado y el valor obtenido, así:
 
 ![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/b1d5a157-9e8e-43a3-a1ff-a4f172f8e7de)
