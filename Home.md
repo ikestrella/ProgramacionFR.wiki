@@ -93,7 +93,7 @@ Se creo una funcion lambda con la cual se busca calcular el error de las aproxim
 ### Integral 4:
 ![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/0dd80572-a9e4-472c-bf9f-c3332a8d8870)
 ### Integral 5:
-![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/da4b79f2-a650-44e6-a312-9e9aab532e81)
+![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/35d3750c-cca6-420b-9048-e2745ba8029f)
 ### Integral 6:
 ![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/fc4b3ee5-ab1e-4474-b8e0-9aecf8f36103)
 ### Integral 7:
