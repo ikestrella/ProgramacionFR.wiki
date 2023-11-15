@@ -10,19 +10,19 @@ En donde:
 
 ![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/94b1a64a-d824-4652-89eb-869ce2e54db2)
 
-## 1. Crear una función con nombre (integracion) que use el método de Simpson para calcular el valor aproximado de cualquier función . Se recomienda analizar lo siguiente:
-Para poder implementar el método de Simpson en código, se definio una funcion que nos da una aproximación de la integracion de la funcion:
+## 1. Crear una función con nombre (integración) que use el método de Simpson para calcular el valor aproximado de cualquier función . Se recomienda analizar lo siguiente:
+Para poder implementar el método de Simpson en código, se definió una función llamada Integral que nos da una como resultado una aproximación de la integración de la función dada.
 
 ![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/e894d5d5-e01f-4b54-92c4-6aa7670462a3)
 
 
-### 1.1 El tipo de dato que devolverá la función integracion.
-El tipo de dato que devuelve esta funcion definida es una valor de tipo Double, como lo indica la funcion.
+### 1.1 El tipo de dato que devolverá la función integración.
+El tipo de dato que devuelve esta función definida es una valor de tipo Double, como lo indica la función.
 
 ### 1.2 ¿Cuáles son los parámetros que recibe la función?
-Esta funcion definida recibe tres parametros, como primer parametro vemos la funcion que se va a integrar, la cual es una funcion lambda; como segundo y tercer parametro se recibe los limites en el cual a es el limite inferior y b es el limite superior. 
+Esta función definida recibe tres parámetros, como primer parámetro vemos la función que se va a integrar, la cual es una función lambda; como segundo y tercer parámetro se recibe los limites en el cual a es el limite inferior y b es el limite superior. 
 
-## 2. Aproxima el valor de las siguientes integrales definidas usando la función integracion creada en el paso 1.
+## 2. Aproxima el valor de las siguientes integrales definidas usando la función integración creada en el paso 1.
 
 ![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/1388afbd-bff3-47d6-8617-9d3df70ae153)
 
@@ -80,7 +80,7 @@ Resultado:
 
 ![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/b1d5a157-9e8e-43a3-a1ff-a4f172f8e7de)
 
-Se creo una funcion lambda con la cual se busca calcular el error de las aproximaciones implementando el metodo de integracion Simpson 1/3:
+Se creo una función lambda con la cual se busca calcular el error de las aproximaciones implementando el método de integración Simpson 1/3:
 
 ![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/928ab792-bb13-4a97-a933-7fbec6f9f8a9)
 
