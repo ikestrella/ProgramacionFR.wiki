@@ -11,7 +11,7 @@ En donde:
 ![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/94b1a64a-d824-4652-89eb-869ce2e54db2)
 
 ## 1. Crear una función con nombre (integracion) que use el método de Simpson para calcular el valor aproximado de cualquier función . Se recomienda analizar lo siguiente:
-Para poder implementar el método de Simpson en código, se definio una funcion en la cual se implementó el metodo, el cual nos da una aproximación de la integración de una función:
+Para poder implementar el método de Simpson en código, se definio una funcion que nos da una aproximación de la integracion de la funcion:
 
 ![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/e894d5d5-e01f-4b54-92c4-6aa7670462a3)
 
