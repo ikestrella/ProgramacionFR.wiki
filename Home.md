@@ -80,4 +80,24 @@ Resultado:
 
 ![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/b1d5a157-9e8e-43a3-a1ff-a4f172f8e7de)
 
-Para calcular el error, debes elaborar una función que haga el cálculo respectivo.
+Se creo una funcion lambda con la cual se busca calcular el error de las aproximaciones implementando el metodo de integracion Simpson 1/3:
+
+![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/928ab792-bb13-4a97-a933-7fbec6f9f8a9)
+
+### Integral 1:
+![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/2f67de1d-043a-43e3-aebe-98fe5d6f6f03)
+### Integral 2:
+![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/657a9495-e8b6-4b23-9ae7-84a14ce3f171)
+### Integral 3:
+![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/0ba29a08-99c5-4f40-a2e1-04e595351be3)
+### Integral 4:
+![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/bd0c3783-24ee-421f-90d1-57626d0d0089)
+### Integral 5:
+![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/da4b79f2-a650-44e6-a312-9e9aab532e81)
+### Integral 6:
+![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/fc4b3ee5-ab1e-4474-b8e0-9aecf8f36103)
+### Integral 7:
+![image](https://github.com/ikestrella/ProgramacionFR/assets/116619952/dc9a4b54-cab3-4cfd-9b3c-ad315284a4ec)
+
+
+
